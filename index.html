@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supreet Kaur (Suki)</title>
+<meta name="description" content="Supreet Kaur (Suki): final-year IT student at NSUT, into developer tools and code quality. Open to software engineering roles.">
+<meta property="og:title" content="Supreet Kaur (Suki)">
+<meta property="og:description" content="Final-year IT student at NSUT, into developer tools and code quality. Open to software engineering roles.">
+<meta property="og:url" content="https://supreeetkaur.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍵</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d1d1f; --soft:#6e6e73; --line:#e8e8ed; --paper:#ffffff; --mist:#f5f5f7;
+  --matcha:#6f9a4c; --matcha-bg:#eef4e8; --accent:#2f6bff; --star:#ffb400;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--mist);color:var(--ink);font:16px/1.6 var(--font)}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* top bar */
+#bar{position:fixed;inset:0 0 auto 0;height:3px;z-index:30}
+#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--matcha),var(--accent))}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .in{max-width:1140px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.rate{display:flex;align-items:center;gap:8px;flex:none}
+.rate small{color:var(--soft);font-size:14px;font-weight:600}
+.stars{display:flex}
+.stars button{border:0;background:none;padding:2px;font-size:22px;line-height:1;color:#d2d2d7;transition:transform .15s,color .15s}
+.stars button.lit{color:var(--star)}
+.stars button:hover{transform:scale(1.25) rotate(-8deg)}
+.stars button.boing{animation:boing .5s}
+@keyframes boing{30%{transform:scale(1.6) rotate(12deg)}60%{transform:scale(.9)}}
+.rmsg{font-size:14px;font-weight:600;white-space:nowrap}
+nav{position:relative;display:flex;gap:2px;overflow-x:auto}
+nav a{flex:none;padding:8px 10px;text-decoration:none;color:var(--soft);font-size:15px;border-radius:8px;transition:color .2s}
+nav a.on,nav a:hover{color:var(--ink)}
+nav .ind{position:absolute;bottom:2px;height:3px;border-radius:3px;background:var(--matcha);transition:left .35s cubic-bezier(.3,1.4,.5,1),width .35s}
+
+.page{max-width:1140px;margin:0 auto;padding:28px 20px 40px;display:grid;grid-template-columns:330px minmax(0,1fr);gap:24px;align-items:start}
+
+/* sidebar */
+aside{position:sticky;top:76px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 24px 24px;display:grid;gap:14px}
+.stage{position:relative;width:100%;max-width:280px;justify-self:center;user-select:none;-webkit-user-select:none}
+.stage svg{width:100%;display:block;overflow:visible}
+.say{position:absolute;top:-4px;right:-8px;max-width:58%;background:var(--ink);color:#fff;font-size:13px;font-weight:600;line-height:1.35;padding:8px 12px;border-radius:14px 14px 14px 4px;opacity:0;transform:translateY(6px) scale(.85);transform-origin:0 100%;transition:opacity .25s,transform .25s;pointer-events:none;z-index:2}
+.say.on{opacity:1;transform:none}
+.poke{text-align:center;font-size:13px;color:var(--soft);margin:-4px 0 0}
+#me{transition:transform .9s cubic-bezier(.3,1.6,.5,1)}
+#bob{animation:bob 3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+#arm{transform-box:view-box;transform-origin:204px 214px;animation:wave 1.6s ease-in-out infinite}
+.fast #arm{animation-duration:.35s}
+.fast #bob{animation-duration:.8s}
+@keyframes wave{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-14deg)}}
+.lid{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);transition:transform .09s ease-in}
+.blink .lid{transform:scaleY(1)}
+#face{transition:transform .25s cubic-bezier(.3,1.8,.5,1);transform-box:fill-box;transform-origin:50% 100%}
+.boop #face{transform:scale(1.06,.94)}
+.boop .cheek{opacity:.8}
+.cheek{opacity:.42;transition:opacity .3s}
+#liquid{transition:transform .5s ease-in-out}
+.sip #liquid{transform:translateY(34px)}
+.ice{animation:float 4s ease-in-out infinite}
+.ice:nth-of-type(2){animation-delay:-1.3s}.ice:nth-of-type(3){animation-delay:-2.6s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(4deg)}}
+.bub{animation:rise 3.2s linear infinite;opacity:0}
+.bub:nth-of-type(2){animation-delay:-.8s}.bub:nth-of-type(3){animation-delay:-1.6s}.bub:nth-of-type(4){animation-delay:-2.4s}
+.sip .bub{animation-duration:.7s}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.8}90%{opacity:.6}100%{transform:translateY(-80px);opacity:0}}
+.hot{cursor:pointer}
+
+aside h1{font-size:27px;text-align:center}
+.aka{text-align:center;color:var(--soft);margin:-10px 0 0;font-size:15px}
+.aka b{color:var(--matcha)}
+.status{justify-self:center;display:inline-flex;align-items:center;gap:8px;background:var(--matcha-bg);color:#3f6424;border-radius:999px;padding:6px 13px;font-size:13px;white-space:nowrap;font-weight:600;text-align:center}
+.status i{flex:none;width:8px;height:8px;border-radius:50%;background:#4caf50;animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(76,175,80,.5)}100%{box-shadow:0 0 0 9px rgba(76,175,80,0)}}
+.bio{margin:0;color:#3a3a3c}
+.links{display:grid;gap:8px}
+.links a{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);text-decoration:none;font-weight:600;transition:background .2s,transform .2s}
+.links a:hover{background:var(--mist);transform:translateX(4px)}
+.links a span{margin-left:auto;color:var(--soft);font-weight:400;font-size:14px}
+.links svg{width:20px;height:20px;flex:none}
+.icons{display:flex;justify-content:center;gap:10px}
+.icons a{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;border:1px solid var(--line);transition:transform .25s cubic-bezier(.3,1.8,.5,1),background .2s}
+.icons a:hover{transform:translateY(-4px) rotate(-6deg);background:var(--mist)}
+.icons svg{width:22px;height:22px}
+
+/* cards */
+main{display:grid;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;scroll-margin-top:84px}
+.card h2{font-size:20px;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.card h2 svg{width:22px;height:22px;color:var(--matcha);flex:none}
+.card.in h2 svg{animation:pop .7s cubic-bezier(.3,1.8,.5,1)}
+@keyframes pop{0%{transform:scale(0) rotate(-90deg)}100%{transform:none}}
+.hello{background:var(--ink);color:#fff;border:0;overflow:hidden;position:relative}
+.hello h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:10px;display:block}
+.hello p{margin:0;color:#d2d2d7;max-width:60ch}
+.wave{display:inline-block;transform-origin:70% 80%;animation:hand 2.2s ease-in-out infinite;cursor:pointer}
+@keyframes hand{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
+.wave.fast{animation-duration:.6s}
+.edu{border-left:2px solid var(--line);padding-left:18px;position:relative}
+.edu::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--matcha)}
+.edu h3{font-size:18px}
+.edu .deg{color:var(--accent);margin:4px 0 0}
+.edu .sch{color:var(--soft);margin:2px 0 0;font-size:15px}
+.edu + .edu{margin-top:20px}
+.job{display:flex;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;align-items:baseline}
+.job .when{color:var(--soft);font-size:14px;white-space:nowrap}
+ul.pts{margin:12px 0 0;padding-left:20px;color:#3a3a3c}
+ul.pts li{margin:4px 0}
+.group{margin-top:14px}
+.group:first-of-type{margin-top:0}
+.group h3{font-size:15px;color:var(--soft);font-weight:600;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--mist);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500;transition:transform .15s,background .2s}
+button.chip:hover{background:#ebebef;transform:translateY(-2px)}
+.chip.m{background:var(--matcha-bg);border-color:#dbe7cf;font-size:15px;padding:8px 14px}
+.chip.jelly{animation:jelly .5s}
+@keyframes jelly{30%{transform:scale(1.2,.85)}50%{transform:scale(.9,1.1)}70%{transform:scale(1.05,.95)}}
+.os{display:grid;gap:12px}
+.os div{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.os b a{text-decoration:none}
+.os b a:hover{text-decoration:underline}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;background:#fff4d6;color:#8a6100;margin-left:6px;vertical-align:2px}
+.snake{background:#0d1117;border-radius:16px;padding:16px;margin-top:14px}
+.snake img{width:100%;display:block}
+.soon{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:var(--matcha-bg);color:#3f6424;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.soon .dots i{display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin:0 1.5px;animation:dot 1.2s infinite}
+.soon .dots i:nth-child(2){animation-delay:.2s}.soon .dots i:nth-child(3){animation-delay:.4s}
+@keyframes dot{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+.btn{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:11px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateX(4px)}
+.muted{color:var(--soft);margin:0}
+.up{opacity:0;transform:translateY(22px);transition:opacity .55s,transform .55s}
+.up.in{opacity:1;transform:none}
+
+footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
+.heart{border:0;background:none;padding:0 2px;color:#e0245e;font-size:18px;display:inline-block;animation:beat 1.4s infinite;vertical-align:-2px}
+@keyframes beat{0%,40%,100%{transform:scale(1)}20%{transform:scale(1.3)}}
+
+.fx{position:fixed;left:0;top:0;pointer-events:none;z-index:50;will-change:transform;user-select:none}
+
+@media(min-width:881px) and (max-height:880px){.stage{max-width:225px}aside{gap:12px}}
+@media(max-height:640px){aside{position:static}}
+@media(max-width:880px){
+  .page{grid-template-columns:minmax(0,1fr)}
+  aside{position:static}
+}
+.rate .short{display:none}
+@media(max-width:640px){nav{display:none}.rate .long{display:none}.rate .short{display:inline}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.up{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"><i></i></div>
+<header>
+  <div class="in">
+    <div class="rate">
+      <small><span class="long">Rate my site</span><span class="short">Rate me</span></small>
+      <div class="stars" id="stars" role="radiogroup" aria-label="Rate this website"></div>
+      <span class="rmsg" id="rmsg" aria-live="polite"></span>
+    </div>
+    <nav aria-label="Sections" id="nav">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#github">GitHub</a><a href="#connect">Connect</a>
+      <span class="ind" id="ind"></span>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+  <aside>
+    <div class="stage" id="stage">
+      <div class="say" id="say"></div>
+      <svg viewBox="0 0 300 330" role="img" aria-label="Cartoon of Suki popping out of a giant iced matcha and waving. Click her eyes, face or the cup.">
+        <defs>
+          <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dece"/><stop offset="1" stop-color="#ecc1a8"/></linearGradient>
+          <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33231e"/><stop offset="1" stop-color="#140d0b"/></linearGradient>
+          <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3d67e"/><stop offset=".5" stop-color="#8dba5c"/><stop offset=".78" stop-color="#cfe2ad"/><stop offset="1" stop-color="#f1f6e6"/></linearGradient>
+          <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".2" stop-color="#fff" stop-opacity=".08"/><stop offset=".85" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+          <clipPath id="cup"><path d="M54 204 L74 308 Q76 318 88 318 L212 318 Q224 318 226 308 L246 204 Q150 230 54 204 Z"/></clipPath>
+          <radialGradient id="shade" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        </defs>
+
+        <ellipse cx="150" cy="322" rx="92" ry="8" fill="url(#shade)"/>
+        <!-- straw -->
+        <path d="M100 200 L70 46" stroke="#fff" stroke-width="15" stroke-linecap="round"/>
+        <path d="M98 190 L72 56" stroke="#8dba5c" stroke-width="15" stroke-dasharray="8 10"/>
+        <!-- back rim -->
+        <ellipse cx="150" cy="202" rx="98" ry="17" fill="#d6e8bd"/>
+
+        <g id="me" style="transform:translateY(170px)"><g id="bob">
+          <path d="M102 122 Q92 44 150 38 Q208 44 198 122 L204 220 L96 220 Z" fill="url(#hair)"/>
+          <path d="M136 152 L164 152 L166 188 L134 188 Z" fill="#e8b59a"/>
+          <path d="M84 236 Q90 194 126 184 L174 184 Q210 194 216 236 Z" fill="#171717"/>
+          <path d="M136 184 L150 212 L164 184 Z" fill="#3e1b24"/>
+          <path d="M139 179 Q150 198 161 179" stroke="#d6b15a" stroke-width="1.5" fill="none"/>
+          <path d="M150 194 l1.9 3.9 4.3 .5 -3.2 2.9 .9 4.3 -3.9 -2.2 -3.9 2.2 .9 -4.3 -3.2 -2.9 4.3 -.5z" fill="#e8c565"/>
+          <g id="face" class="hot" data-hit="face">
+            <ellipse cx="150" cy="105" rx="45" ry="51" fill="url(#skin)"/>
+            <ellipse class="cheek" cx="121" cy="126" rx="10.5" ry="6.5" fill="#f2998a"/>
+            <ellipse class="cheek" cx="179" cy="126" rx="10.5" ry="6.5" fill="#f2998a"/>
+            <path d="M151 110 Q148 121 153 124" stroke="#cf9376" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <path id="mouth" d="M135 134 Q150 147 165 134" stroke="#c4625a" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+          </g>
+          <!-- hair front: middle part, long curtains, a shine -->
+          <path d="M150 50 Q113 54 107 104 Q103 150 99 212 L86 214 Q78 128 93 84 Q111 48 150 46 Z" fill="url(#hair)"/>
+          <path d="M150 50 Q187 54 193 104 Q197 150 201 212 L214 214 Q222 128 207 84 Q189 48 150 46 Z" fill="url(#hair)"/>
+          <path d="M107 96 Q111 58 150 52 Q189 58 193 96 Q179 66 152 60 L150 68 L148 60 Q121 66 107 96 Z" fill="url(#hair)"/>
+          <path d="M118 62 Q132 54 144 54" stroke="#5a4038" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+          <path d="M198 120 Q214 150 207 190" stroke="#241815" stroke-width="2" fill="none" opacity=".8"/>
+          <path d="M100 130 Q90 160 95 196" stroke="#241815" stroke-width="2" fill="none" opacity=".8"/>
+          <!-- brows -->
+          <path d="M117 86 Q129 79 141 85" stroke="#24170f" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <path d="M159 85 Q171 79 183 86" stroke="#24170f" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <!-- eyes -->
+          <g class="hot" data-hit="eyes">
+            <ellipse cx="129" cy="104" rx="10.5" ry="11.5" fill="#fff"/>
+            <ellipse cx="171" cy="104" rx="10.5" ry="11.5" fill="#fff"/>
+            <g id="pupils">
+              <circle cx="129" cy="105" r="7.2" fill="#6b4329"/><circle cx="129" cy="105" r="3.8" fill="#1b110c"/><circle cx="126.5" cy="102" r="2.3" fill="#fff"/>
+              <circle cx="171" cy="105" r="7.2" fill="#6b4329"/><circle cx="171" cy="105" r="3.8" fill="#1b110c"/><circle cx="168.5" cy="102" r="2.3" fill="#fff"/>
+            </g>
+            <ellipse class="lid" cx="129" cy="104" rx="11.5" ry="12.5" fill="#f2d2bf"/>
+            <ellipse class="lid" cx="171" cy="104" rx="11.5" ry="12.5" fill="#f2d2bf"/>
+            <path d="M117 98 Q129 89 141 97" stroke="#1b110c" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M159 97 Q171 89 183 98" stroke="#1b110c" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M118 98 l-5 -3 M182 98 l5 -3" stroke="#1b110c" stroke-width="2" stroke-linecap="round"/>
+          </g>
+        </g></g>
+
+        <!-- waving arm -->
+        <g id="arm" class="hot" data-hit="arm" style="opacity:0">
+          <path d="M204 214 Q230 176 240 118" stroke="#171717" stroke-width="22" stroke-linecap="round" fill="none"/>
+          <ellipse cx="242" cy="102" rx="14" ry="17" fill="#efc5aa"/>
+          <g stroke="#efc5aa" stroke-width="7" stroke-linecap="round">
+            <path d="M231 94 L225 76"/><path d="M239 89 L237 69"/><path d="M247 89 L250 70"/><path d="M254 96 L261 80"/><path d="M229 110 L216 104"/>
+          </g>
+        </g>
+
+        <!-- cup front -->
+        <g class="hot" data-hit="cup">
+          <g clip-path="url(#cup)">
+            <g id="liquid">
+              <rect x="40" y="196" width="220" height="140" fill="url(#tea)"/>
+              <path d="M40 204 Q150 232 260 204 L260 214 Q150 240 40 214 Z" fill="#a4cc70" opacity=".6"/>
+              <rect class="ice" x="86" y="232" width="34" height="30" rx="8" fill="#fff" opacity=".45"/>
+              <rect class="ice" x="176" y="238" width="30" height="28" rx="8" fill="#fff" opacity=".4"/>
+              <rect class="ice" x="130" y="262" width="28" height="26" rx="8" fill="#fff" opacity=".35"/>
+              <circle class="bub" cx="110" cy="300" r="3" fill="#fff"/>
+              <circle class="bub" cx="160" cy="304" r="2.5" fill="#fff"/>
+              <circle class="bub" cx="195" cy="298" r="3.2" fill="#fff"/>
+              <circle class="bub" cx="135" cy="306" r="2.2" fill="#fff"/>
+            </g>
+          </g>
+          <path d="M54 204 L74 308 Q76 318 88 318 L212 318 Q224 318 226 308 L246 204 Q150 230 54 204 Z" fill="url(#gloss)"/>
+          <path d="M52 202 Q150 232 248 202" stroke="#fff" stroke-width="4" fill="none" opacity=".95"/>
+          <path d="M66 222 L80 296" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+          <g fill="#fff" opacity=".7"><circle cx="216" cy="250" r="2.4"/><circle cx="222" cy="272" r="1.8"/><circle cx="90" cy="282" r="2"/></g>
+          <!-- little leaf sticker -->
+          <g transform="translate(150 290)">
+            <circle r="13" fill="#fff" opacity=".92"/>
+            <path d="M-6 5 Q-7 -7 6 -6 Q7 6 -6 5 Z" fill="#6f9a4c"/><path d="M-5 4 L4 -5" stroke="#fff" stroke-width="1.3"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <p class="poke">Poke me: my eyes, my face, my arm or the cup</p>
+    <h1>Supreet Kaur</h1>
+    <p class="aka">but everyone calls me <b>Suki</b></p>
+    <span class="status"><i></i>Open to software engineering roles</span>
+    <p class="bio">Into developer tools and code quality. Having project ideas is great. Building them is the expensive part, and I'm always working on the next one.</p>
+    <div class="icons" id="links"></div>
+  </aside>
+
+  <main>
+    <section class="card hello up" id="about" data-say="that's me!">
+      <h2>Hi, I'm Suki <span class="wave" id="wave" role="img" aria-label="waving hand">👋</span></h2>
+      <p>I'm a final-year Information Technology student at NSUT who likes developer tools and clean, well-tested code. I grew up in Sohar, Oman, where I did all my schooling, and this summer I went back there to ship a production web app as a full-stack intern.</p>
+    </section>
+
+    <section class="card up" id="education" data-say="15 years of school in Oman, now NSUT 🎓">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 2 3 3.5 6 3.5s6-1.5 6-3.5v-5"/></svg>Education</h2>
+      <div class="edu">
+        <h3>Bachelor of Technology, Information Technology</h3>
+        <p class="deg">Netaji Subhas University of Technology (NSUT), New Delhi</p>
+        <p class="sch">2023 – 2027</p>
+      </div>
+      <div class="edu">
+        <h3>Kindergarten to Class XII (CBSE)</h3>
+        <p class="deg">Indian School Sohar, Oman</p>
+        <p class="sch">2008 – 2023 · my whole school life, all in Oman</p>
+      </div>
+    </section>
+
+    <section class="card up" id="experience" data-say="my first real users! 🏭">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Experience</h2>
+      <div class="job"><h3 style="font-size:18px">Full Stack Developer Intern</h3><span class="when">Jul – Sep 2026</span></div>
+      <p style="color:var(--accent);margin:4px 0 0">Jindal Steel Sohar LLC (Rolling Mill), Oman</p>
+      <ul class="pts">
+        <li>Built and shipped a production web app that replaced paper defect reporting on the mill floor, working directly with the Assistant Manager from problem statement to sign-off.</li>
+        <li>A phone-first defect-logging flow, a 5-stage repair workflow for 5 user roles with access control, and risk scoring before high-risk defects can be closed.</li>
+        <li>Owned testing and launch: a 214-check walkthrough, two security audits with every finding fixed, and verified backup restores.</li>
+      </ul>
+      <div class="chips" style="margin-top:14px" data-chips="React,Node.js,Express,MongoDB Atlas,JWT,Vercel,Render"></div>
+    </section>
+
+    <section class="card up" id="opensource" data-say="fingers crossed for the merges 🤞">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5v7M8.3 7.2l7.4 3.6"/></svg>Open source</h2>
+      <div class="os">
+        <div><b><a href="https://github.com/ordewell/ordewell">Ordewell</a></b><span class="pill">PR #529 in review</span><p class="muted" style="margin-top:4px">An AI coding-agent orchestrator. My change keeps API keys out of shell history by reading them from a hidden prompt or a pipe, with new tests.</p></div>
+        <div><b><a href="https://github.com/perses">Perses</a></b><span class="pill">PR #1025 in review</span><p class="muted" style="margin-top:4px">CNCF monitoring dashboards. My change fixes a formatter that broke some valid queries, with 8 new tests.</p></div>
+      </div>
+    </section>
+
+    <section class="card up" id="skills" data-say="click a skill, go on ✨">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Skills</h2>
+      <div id="skillgroups"></div>
+    </section>
+
+    <section class="card up" id="github" data-say="more coming soon, promise ✨">
+      <h2><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</h2>
+      <p class="muted">My GitHub is just getting started. I have plenty of ideas in the works, and there's a lot more to come.</p>
+      <span class="soon">Building the next one <span class="dots"><i></i><i></i><i></i></span></span>
+      <div class="snake"><img src="https://raw.githubusercontent.com/supreeetkaur/supreeetkaur/output/github-snake-dark.svg" alt="A snake eating my GitHub contribution graph"></div>
+      <a class="btn" href="https://github.com/supreeetkaur">Visit my GitHub →</a>
+    </section>
+
+    <section class="card up" id="also" data-say="IEEE gang 💙">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg>Also</h2>
+      <ul class="pts" style="margin-top:0">
+        <li>Member of the IEEE NSUT Student Branch since 2023. Took part in IEEE TENSYMP 2024 and DSSYWLC '24.</li>
+        <li>Selected for the McKinsey.org Forward Program (2026, in progress).</li>
+      </ul>
+    </section>
+
+    <section class="card up" id="life" data-say="matcha break? 🍵">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg>Outside code</h2>
+      <div class="chips">
+        <button class="chip m" data-fun="matcha">🍵 Matcha</button>
+        <button class="chip m" data-fun="travel">✈️ Travelling</button>
+        <button class="chip m" data-fun="friends">💛 My friends</button>
+      </div>
+      <p class="muted" style="margin-top:12px;font-size:14px">Go on, click them.</p>
+    </section>
+
+    <section class="card up" id="connect" data-say="say hi! 👋">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H5.2L4 17.2z"/></svg>Connect</h2>
+      <p class="muted">The easiest way to reach me is LinkedIn.</p>
+      <div class="links" id="links2" style="margin-top:14px"></div>
+    </section>
+  </main>
+</div>
+
+<footer>Crafted with <button class="heart" id="heart" aria-label="Send love">♥</button> by Supreet &amp; Claude Code</footer>
+
+<script>
+{
+// ===== Things you can edit =====
+const INSTAGRAM = 'supreetkauxr';
+const SKILLS = [
+  ['Languages', ['Python','JavaScript','C++','C','SQL','HTML','CSS']],
+  ['Web & backend', ['React','Node.js','Express.js','REST APIs','JWT auth','MongoDB']],
+  ['Cloud & tools', ['Git','GitHub','Docker','Vercel','Render','MongoDB Atlas','VS Code']],
+  ['AI', ['AI coding agents (Claude Code)','Model Context Protocol (MCP)']],
+  ['Data', ['pandas','NumPy','Matplotlib']],
+  ['Core CS', ['Data structures & algorithms','OOP','DBMS','Operating systems']],
+  ['How I work', ['Requirements gathering','Test planning','Talking to stakeholders','Technical docs']]
+];
+const LINES = {
+  hello: "Hi, I'm Suki! 👋",
+  face: ['hehe, that tickles', 'boop! 😆', 'hey, personal space 🙈', 'matcha first, code later 🍵'],
+  eyes: ['👀 I saw that', 'blink blink ✨', 'ow, my eyes 😵'],
+  arm: ['hiii! 👋👋', 'waving as fast as I can 💨'],
+  cup: ['*sluuurp* 🍵', 'ahh, refreshing', 'my third matcha today, shh'],
+  rate: ['', 'oof 😢', 'I can do better 🙂', 'thank you 😊', 'yay, thank you! 😍', 'you made my day! 🤩']
+};
+// ===============================
+
+const $ = s => document.querySelector(s);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pick = a => a[Math.floor(Math.random()*a.length)];
+
+// ---- particles: confetti, hearts, drops, planes ----
+const fx = [];
+function spray(x, y, kind, n){
+  for (let i=0;i<n;i++){
+    const el = document.createElement('span');
+    el.className = 'fx';
+    const a = -Math.PI/2 + (Math.random()-.5)*2.6, sp = 3 + Math.random()*6;
+    const p = {el, x, y, vx:Math.cos(a)*sp, vy:Math.sin(a)*sp, r:Math.random()*360, vr:(Math.random()-.5)*16, life:1, g:.18};
+    if (kind === 'confetti'){ el.style.cssText += `width:8px;height:12px;border-radius:2px;background:${pick(['#6f9a4c','#2f6bff','#ffb400','#e0245e','#a4cc70'])}`; }
+    else if (kind === 'drops'){ el.style.cssText += `width:9px;height:9px;border-radius:50% 50% 50% 0;background:${pick(['#8dba5c','#a4cc70','#b3d67e'])}`; }
+    else { el.textContent = kind; el.style.fontSize = (16 + Math.random()*12) + 'px'; p.g = .08; p.vy -= 1; }
+    document.body.appendChild(el); fx.push(p);
+  }
+}
+function flyPlane(){
+  const el = document.createElement('span');
+  el.className = 'fx'; el.textContent = '✈️'; el.style.fontSize = '38px';
+  document.body.appendChild(el);
+  fx.push({el, x:-60, y:innerHeight*.55, vx:9, vy:-1.6, r:0, vr:0, life:1, g:0, plane:true});
+}
+function tick(){
+  for (let i = fx.length-1; i >= 0; i--){
+    const p = fx[i];
+    p.vy += p.g; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+    p.life -= p.plane ? 0 : .012;
+    p.el.style.transform = `translate(${p.x}px,${p.y}px) rotate(${p.r}deg)`;
+    p.el.style.opacity = Math.max(0, p.life);
+    if (p.life <= 0 || p.x > innerWidth + 80){ p.el.remove(); fx.splice(i,1); }
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+const centerOf = el => { const r = el.getBoundingClientRect(); return [r.left + r.width/2, r.top + r.height/2]; };
+
+// ---- avatar ----
+const stage = $('#stage'), say = $('#say'), me = $('#me'), arm = $('#arm');
+let sayT;
+function speak(t, ms = 2200){ if (!t) return; say.textContent = t; say.classList.add('on'); clearTimeout(sayT); sayT = setTimeout(() => say.classList.remove('on'), ms); }
+let fastT;
+function hype(){ stage.classList.add('fast'); clearTimeout(fastT); fastT = setTimeout(() => stage.classList.remove('fast'), 2500); }
+function blink(){ stage.classList.add('blink'); setTimeout(() => stage.classList.remove('blink'), 140); }
+function splash(n){ const r = stage.getBoundingClientRect(); spray(r.left + r.width*.5, r.top + r.height*.62, 'drops', n); }
+
+// pop up out of the cup
+setTimeout(() => { me.style.transform = 'translateY(0)'; }, reduce ? 0 : 400);
+setTimeout(() => { arm.style.transition = 'opacity .3s'; arm.style.opacity = 1; splash(14); speak(LINES.hello, 2800); }, reduce ? 0 : 900);
+
+// natural blinking
+(function autoBlink(){ setTimeout(() => { blink(); if (Math.random() < .3) setTimeout(blink, 220); autoBlink(); }, 2500 + Math.random()*3000); })();
+
+// eyes follow the pointer
+const pupils = $('#pupils');
+addEventListener('pointermove', e => {
+  const [cx, cy] = centerOf(stage);
+  const a = Math.atan2(e.clientY - cy, e.clientX - cx), d = Math.min(3.2, Math.hypot(e.clientX - cx, e.clientY - cy)/80);
+  pupils.setAttribute('transform', `translate(${(Math.cos(a)*d).toFixed(2)} ${(Math.sin(a)*d).toFixed(2)})`);
+});
+
+// what each part does when you poke it
+const mouth = $('#mouth'), SMILE = mouth.getAttribute('d');
+stage.addEventListener('click', e => {
+  const hit = e.target.closest('[data-hit]');
+  hype();
+  if (!hit) return;
+  const what = hit.dataset.hit;
+  if (what === 'eyes'){ blink(); setTimeout(blink, 250); setTimeout(blink, 500); speak(pick(LINES.eyes)); }
+  if (what === 'face'){
+    stage.classList.add('boop');
+    mouth.setAttribute('d', 'M135 132 Q150 152 165 132 Q150 138 135 132 Z');
+    setTimeout(() => { stage.classList.remove('boop'); mouth.setAttribute('d', SMILE); }, 700);
+    speak(pick(LINES.face)); spray(...centerOf(stage), '💕', 3);
+  }
+  if (what === 'arm'){ speak(pick(LINES.arm)); }
+  if (what === 'cup'){ sip(); }
+});
+function sip(){
+  stage.classList.add('sip'); speak(pick(LINES.cup));
+  setTimeout(() => { stage.classList.remove('sip'); splash(10); }, 1100);
+}
+
+// the speech bubble reacts to the section you scroll to
+const said = new Set();
+const sio = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting && !said.has(en.target.id)){ said.add(en.target.id); speak(en.target.dataset.say); }
+}), {rootMargin:'-40% 0px -50% 0px'});
+document.querySelectorAll('[data-say]').forEach(s => sio.observe(s));
+
+// ---- waving hand in the greeting ----
+$('#wave').addEventListener('click', e => { e.currentTarget.classList.add('fast'); spray(e.clientX, e.clientY, '👋', 5); hype(); speak(LINES.hello); setTimeout(() => $('#wave').classList.remove('fast'), 2000); });
+
+// ---- star rating (kept in this browser only) ----
+const stars = $('#stars'), rmsg = $('#rmsg');
+stars.innerHTML = [1,2,3,4,5].map(n => `<button role="radio" aria-checked="false" aria-label="${n} star${n>1?'s':''}" data-n="${n}">★</button>`).join('');
+const sb = [...stars.children];
+function light(n){ sb.forEach((b,i) => b.classList.toggle('lit', i < n)); }
+let rating = 0;
+try { rating = +localStorage.getItem('suki-rating') || 0; } catch(e) {}
+light(rating);
+if (rating) rmsg.textContent = 'thanks!';
+sb.forEach(b => {
+  b.addEventListener('mouseenter', () => light(+b.dataset.n));
+  b.addEventListener('click', () => {
+    rating = +b.dataset.n;
+    try { localStorage.setItem('suki-rating', rating); } catch(e) {}
+    sb.forEach((x,i) => { x.setAttribute('aria-checked', i === rating-1); x.classList.remove('boing'); if (i < rating) setTimeout(() => x.classList.add('boing'), i*60); });
+    light(rating);
+    rmsg.textContent = rating >= 4 ? 'yay! 🤩' : rating === 3 ? 'thank you 😊' : 'aw, noted 🥲';
+    speak(LINES.rate[rating]);
+    const [x, y] = centerOf(b);
+    spray(x, y, rating >= 4 ? 'confetti' : '⭐', rating >= 4 ? 40 : 6);
+  });
+});
+stars.addEventListener('mouseleave', () => light(rating));
+
+// ---- links ----
+const ICONS = {
+  LinkedIn: '<svg viewBox="0 0 24 24"><path fill="#0a66c2" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></svg>',
+  GitHub: '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>',
+  Instagram: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#e1306c" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#e1306c" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="#e1306c"/></svg>'
+};
+const LINKS = [
+  ['LinkedIn', 'https://www.linkedin.com/in/supreetkaur-nsut/', 'supreetkaur-nsut'],
+  ['GitHub', 'https://github.com/supreeetkaur', 'supreeetkaur']
+];
+if (INSTAGRAM) LINKS.push(['Instagram', 'https://www.instagram.com/' + encodeURIComponent(INSTAGRAM) + '/', '@' + INSTAGRAM]);
+const linkHTML = LINKS.map(([n,u,h]) => `<a href="${esc(u)}">${ICONS[n]}${n}<span>${esc(h)}</span></a>`).join('');
+$('#links').innerHTML = LINKS.map(([n,u,h]) => `<a href="${esc(u)}" aria-label="${n}" title="${esc(h)}">${ICONS[n]}</a>`).join('');
+$('#links2').innerHTML = linkHTML;
+
+// ---- skills and chips: click for a little pop ----
+$('#skillgroups').innerHTML = SKILLS.map(([g, items]) => `<div class="group"><h3>${esc(g)}</h3><div class="chips">${items.map(i => `<button class="chip">${esc(i)}</button>`).join('')}</div></div>`).join('');
+document.querySelectorAll('[data-chips]').forEach(d => d.innerHTML = d.dataset.chips.split(',').map(c => `<button class="chip">${esc(c)}</button>`).join(''));
+document.addEventListener('click', e => {
+  const c = e.target.closest('.chip');
+  if (!c) return;
+  c.classList.remove('jelly'); void c.offsetWidth; c.classList.add('jelly');
+  const [x, y] = centerOf(c);
+  const fun = c.dataset.fun;
+  if (fun === 'matcha'){ spray(x, y, '🍵', 6); sip(); }
+  else if (fun === 'travel'){ flyPlane(); speak('next stop: anywhere ✈️'); }
+  else if (fun === 'friends'){ spray(x, y, '💛', 12); speak('my people 💛'); }
+  else spray(x, y, '✨', 4);
+});
+
+// ---- footer heart ----
+$('#heart').addEventListener('click', e => { spray(e.clientX, e.clientY, pick(['💚','💛','💙','💖']), 14); speak('thank you for visiting 💚'); });
+
+// ---- cards fade in ----
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.12});
+document.querySelectorAll('.up').forEach(el => io.observe(el));
+
+// ---- nav: sliding underline + progress bar ----
+const navLinks = [...document.querySelectorAll('#nav a')], ind = $('#ind');
+function moveInd(a){ if (!a) return; ind.style.left = a.offsetLeft + 8 + 'px'; ind.style.width = a.offsetWidth - 16 + 'px'; }
+let curNav = -1;
+function onScroll(){
+  $('#bar i').style.width = (scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) * 100) + '%';
+  let cur = 0;
+  navLinks.forEach((a,i) => { const s = $(a.getAttribute('href')); if (s && s.getBoundingClientRect().top < innerHeight*.35) cur = i; });
+  if (cur !== curNav){ curNav = cur; navLinks.forEach((a,i) => a.classList.toggle('on', i === cur)); moveInd(navLinks[cur]); }
+}
+addEventListener('scroll', onScroll, {passive:true});
+addEventListener('resize', () => moveInd(navLinks[curNav]));
+onScroll();
+}
+</script>
+</body>
+</html>
