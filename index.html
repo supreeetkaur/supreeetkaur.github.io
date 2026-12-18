@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Supreet Kaur (Suki)</title>
-<meta name="description" content="Supreet Kaur (Suki): final-year IT student at NSUT, into developer tools and code quality. Open to software engineering roles.">
-<meta property="og:title" content="Supreet Kaur (Suki)">
+<title>Supreet Kaur</title>
+<meta name="description" content="Supreet Kaur: final-year IT student at NSUT, into developer tools and code quality. Open to software engineering roles.">
+<meta property="og:title" content="Supreet Kaur">
 <meta property="og:description" content="Final-year IT student at NSUT, into developer tools and code quality. Open to software engineering roles.">
 <meta property="og:url" content="https://supreeetkaur.github.io/">
 <meta property="og:type" content="website">
@@ -182,7 +182,7 @@ footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
   <aside>
     <div class="stage" id="stage">
       <div class="say" id="say"></div>
-      <svg viewBox="0 0 300 330" role="img" aria-label="Cartoon of Suki popping out of a giant iced matcha and waving. Click her eyes, face or the cup.">
+      <svg viewBox="0 0 300 330" role="img" aria-label="Cartoon of Supreet popping out of a giant iced matcha and waving. Click the eyes, face, arm or the cup.">
         <defs>
           <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dece"/><stop offset="1" stop-color="#ecc1a8"/></linearGradient>
           <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33231e"/><stop offset="1" stop-color="#140d0b"/></linearGradient>
@@ -277,7 +277,6 @@ footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
     </div>
     <p class="poke">Poke me: my eyes, my face, my arm or the cup</p>
     <h1>Supreet Kaur</h1>
-    <p class="aka">but everyone calls me <b>Suki</b></p>
     <span class="status"><i></i>Open to software engineering roles</span>
     <p class="bio">Into developer tools and code quality. Having project ideas is great. Building them is the expensive part, and I'm always working on the next one.</p>
     <div class="icons" id="links"></div>
@@ -285,7 +284,7 @@ footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
 
   <main>
     <section class="card hello up" id="about" data-say="that's me!">
-      <h2>Hi, I'm Suki <span class="wave" id="wave" role="img" aria-label="waving hand">👋</span></h2>
+      <h2>Hi, I'm Supreet <span class="wave" id="wave" role="img" aria-label="waving hand">👋</span></h2>
       <p>I'm a final-year Information Technology student at NSUT who likes developer tools and clean, well-tested code. I grew up in Sohar, Oman, where I did all my schooling, and this summer I went back there to ship a production web app as a full-stack intern.</p>
     </section>
 
@@ -378,7 +377,7 @@ const SKILLS = [
   ['How I work', ['Requirements gathering','Test planning','Talking to stakeholders','Technical docs']]
 ];
 const LINES = {
-  hello: "Hi, I'm Suki! 👋",
+  hello: "Hi, I'm Supreet! 👋",
   face: ['hehe, that tickles', 'boop! 😆', 'hey, personal space 🙈', 'matcha first, code later 🍵'],
   eyes: ['👀 I saw that', 'blink blink ✨', 'ow, my eyes 😵'],
   arm: ['hiii! 👋👋', 'waving as fast as I can 💨'],
@@ -488,14 +487,14 @@ stars.innerHTML = [1,2,3,4,5].map(n => `<button role="radio" aria-checked="false
 const sb = [...stars.children];
 function light(n){ sb.forEach((b,i) => b.classList.toggle('lit', i < n)); }
 let rating = 0;
-try { rating = +localStorage.getItem('suki-rating') || 0; } catch(e) {}
+try { rating = +localStorage.getItem('supreet-rating') || 0; } catch(e) {}
 light(rating);
 if (rating) rmsg.textContent = 'thanks!';
 sb.forEach(b => {
   b.addEventListener('mouseenter', () => light(+b.dataset.n));
   b.addEventListener('click', () => {
     rating = +b.dataset.n;
-    try { localStorage.setItem('suki-rating', rating); } catch(e) {}
+    try { localStorage.setItem('supreet-rating', rating); } catch(e) {}
     sb.forEach((x,i) => { x.setAttribute('aria-checked', i === rating-1); x.classList.remove('boing'); if (i < rating) setTimeout(() => x.classList.add('boing'), i*60); });
     light(rating);
     rmsg.textContent = rating >= 4 ? 'yay! 🤩' : rating === 3 ? 'thank you 😊' : 'aw, noted 🥲';
