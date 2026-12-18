@@ -137,6 +137,7 @@ button.chip:hover{background:#ebebef;transform:translateY(-2px)}
 .os b a{text-decoration:none}
 .os b a:hover{text-decoration:underline}
 .pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;background:#fff4d6;color:#8a6100;margin-left:6px;vertical-align:2px}
+a.pill.merged{background:#e6f2d8;color:#3f6b22}
 .snake{background:#0d1117;border-radius:16px;padding:16px;margin-top:14px}
 .snake img{width:100%;display:block}
 .soon{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:var(--matcha-bg);color:#3f6424;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
@@ -317,11 +318,11 @@ footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
       <div class="chips" style="margin-top:14px" data-chips="React,Node.js,Express,MongoDB Atlas,JWT,Vercel,Render"></div>
     </section>
 
-    <section class="card up" id="opensource" data-say="fingers crossed for the merges 🤞">
+    <section class="card up" id="opensource" data-say="my first merge! 🎉">
       <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5v7M8.3 7.2l7.4 3.6"/></svg>Open source</h2>
       <div class="os">
-        <div><b><a href="https://github.com/ordewell/ordewell">Ordewell</a></b><span class="pill">PR #529 in review</span><p class="muted" style="margin-top:4px">An AI coding-agent orchestrator. My change keeps API keys out of shell history by reading them from a hidden prompt or a pipe, with new tests.</p></div>
-        <div><b><a href="https://github.com/perses">Perses</a></b><span class="pill">PR #1025 in review</span><p class="muted" style="margin-top:4px">CNCF monitoring dashboards. My change fixes a formatter that broke some valid queries, with 8 new tests.</p></div>
+        <div><b><a href="https://github.com/ordewell/ordewell">Ordewell</a></b><a class="pill merged" href="https://github.com/ordewell/ordewell/pull/529">PR #529 merged ✓</a><p class="muted" style="margin-top:4px">An AI coding-agent orchestrator. My change keeps API keys out of shell history by reading them from a hidden prompt or a pipe, with new tests.</p></div>
+        <div><b><a href="https://github.com/perses">Perses</a></b><a class="pill" href="https://github.com/perses/plugins/pull/1025">PR #1025 in review</a><p class="muted" style="margin-top:4px">CNCF monitoring dashboards. My change fixes a formatter that broke some valid queries, with 8 new tests.</p></div>
       </div>
     </section>
 
