@@ -194,6 +194,8 @@ footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
           <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3d67e"/><stop offset=".5" stop-color="#8dba5c"/><stop offset=".78" stop-color="#cfe2ad"/><stop offset="1" stop-color="#f1f6e6"/></linearGradient>
           <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".2" stop-color="#fff" stop-opacity=".08"/><stop offset=".85" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
           <clipPath id="cup"><path d="M54 204 L74 308 Q76 318 88 318 L212 318 Q224 318 226 308 L246 204 Q150 230 54 204 Z"/></clipPath>
+          <!-- everything above the rim, and just inside the cup below it, so she never shows under the cup -->
+          <clipPath id="popout"><path d="M-100 -200 H400 V204 H243 L222 308 H78 L57 204 H-100 Z"/></clipPath>
           <radialGradient id="shade" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
         </defs>
 
@@ -204,7 +206,7 @@ footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
         <!-- back rim -->
         <ellipse cx="150" cy="202" rx="98" ry="17" fill="#d6e8bd"/>
 
-        <g id="me" style="transform:translateY(170px)"><g id="bob">
+        <g clip-path="url(#popout)"><g id="me" style="transform:translateY(170px)"><g id="bob">
           <path d="M102 122 Q92 44 150 38 Q208 44 198 122 L204 220 L96 220 Z" fill="url(#hair)"/>
           <path d="M136 152 L164 152 L166 188 L134 188 Z" fill="#e8b59a"/>
           <path d="M84 236 Q90 194 126 184 L174 184 Q210 194 216 236 Z" fill="#171717"/>
@@ -242,7 +244,7 @@ footer{text-align:center;padding:10px 20px 50px;color:var(--soft)}
             <path d="M159 97 Q171 89 183 98" stroke="#1b110c" stroke-width="3" fill="none" stroke-linecap="round"/>
             <path d="M118 98 l-5 -3 M182 98 l5 -3" stroke="#1b110c" stroke-width="2" stroke-linecap="round"/>
           </g>
-        </g></g>
+        </g></g></g>
 
         <!-- waving arm -->
         <g id="arm" class="hot" data-hit="arm" style="opacity:0">
